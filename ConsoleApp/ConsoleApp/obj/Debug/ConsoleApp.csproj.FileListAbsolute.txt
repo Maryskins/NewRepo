@@ -1,0 +1,22 @@
+C:\Users\student\source\repos\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.exe.config
+C:\Users\student\source\repos\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.exe
+C:\Users\student\source\repos\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.pdb
+C:\Users\student\source\repos\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+C:\Users\student\source\repos\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.exe
+C:\Users\student\source\repos\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.pdb
+C:\Users\Софья Александровна\Desktop\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.exe.config
+C:\Users\Софья Александровна\Desktop\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.exe
+C:\Users\Софья Александровна\Desktop\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.pdb
+C:\Users\Софья Александровна\Desktop\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+C:\Users\Софья Александровна\Desktop\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.exe.config
+C:\Users\Софья Александровна\Desktop\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Софья Александровна\Desktop\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.exe
+C:\Users\Софья Александровна\Desktop\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.pdb
+C:\Users\student\Desktop\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.exe.config
+C:\Users\student\Desktop\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.exe
+C:\Users\student\Desktop\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.pdb
+C:\Users\student\Desktop\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+C:\Users\student\Desktop\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.exe
+C:\Users\student\Desktop\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.pdb
